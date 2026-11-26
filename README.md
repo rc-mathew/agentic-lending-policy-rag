@@ -26,6 +26,10 @@ written by hand in plain Python, and a LangGraph agent.
 > **Live demo:** [lending-policy-assistant.streamlit.app](https://lending-policy-assistant.streamlit.app)
 > (free tier: the app sleeps when idle, so the first load can take a minute).
 
+**TL;DR:** plain RAG gets 82% of a hand-checked 60-question set right. Letting an agent search again and
+call calculator tools lifts that to 91% and cuts false refusals from 6% to 0%, all on free tiers.
+To run it yourself, see [Setup](#setup) (needs a free Gemini API key).
+
 ## Results
 
 All 60 gold questions (30 direct, 10 multi-hop, 10 calculation, 10 unanswerable), each checked
